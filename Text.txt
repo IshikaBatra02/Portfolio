@@ -1,0 +1,6 @@
+portfolio/
+│
+├── index.html          # Main HTML file
+├── style.css           # Stylesheet
+├── script.js           # JavaScript for interactivity
+└── README.md           # Deployment instructions
